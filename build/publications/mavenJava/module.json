@@ -1,0 +1,69 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.bluebed",
+    "module": "NovaUHCAPI",
+    "version": "1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.7"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "NovaUHCAPI-1.0.jar",
+          "url": "NovaUHCAPI-1.0.jar",
+          "size": 12737,
+          "sha512": "a2d22d0e8d8753ddedac3e31fc996988933255a42b1bdd67e3838c889c4ff2771ecdfa975e28a5741e7d269fffaaedaea7e886c6cf7099b7ee58072c95c17cd1",
+          "sha256": "d9880b6c4b5f9e6fbafb69081ae2b2a8f2718246a3b2610810a7cc6106dae005",
+          "sha1": "566be13708bcc78f5370b66c84cfab0c150ba18a",
+          "md5": "4401c3aa46af7167a65837c0b8edb7c4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.projectlombok",
+          "module": "lombok",
+          "version": {
+            "requires": "1.18.30"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "NovaUHCAPI-1.0.jar",
+          "url": "NovaUHCAPI-1.0.jar",
+          "size": 12737,
+          "sha512": "a2d22d0e8d8753ddedac3e31fc996988933255a42b1bdd67e3838c889c4ff2771ecdfa975e28a5741e7d269fffaaedaea7e886c6cf7099b7ee58072c95c17cd1",
+          "sha256": "d9880b6c4b5f9e6fbafb69081ae2b2a8f2718246a3b2610810a7cc6106dae005",
+          "sha1": "566be13708bcc78f5370b66c84cfab0c150ba18a",
+          "md5": "4401c3aa46af7167a65837c0b8edb7c4"
+        }
+      ]
+    }
+  ]
+}
